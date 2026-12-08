@@ -1,4 +1,6 @@
 {
+  "workbench.colorTheme": "Dark Modern",
+
   "workbench.colorCustomizations": {
     "editor.background": "#18171F",
     "editor.foreground": "#F1EDF5",
