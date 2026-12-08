@@ -89,13 +89,22 @@
       {
         "scope": "entity.name.tag",
         "settings": {
-          "foreground": "#A5D6B0"
+          "foreground": "#A18ACF"
         }
       },
       {
         "scope": "entity.other.attribute-name",
         "settings": {
-          "foreground": "#BBA5EF"
+          "foreground": "#C9B9F4"
+        }
+      },
+      {
+        "scope": [
+          "punctuation.definition.tag",
+          "punctuation.separator.key-value.html"
+        ],
+        "settings": {
+          "foreground": "#9892A2"
         }
       },
       {
